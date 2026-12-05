@@ -1,0 +1,20 @@
+{
+  "name": "rensa",
+  "package": "rensa",
+  "version": "1.0.0",
+  "title": "مكتبة rensa — مكتبة rensa للغة APL للغة APL",
+  "description": "مكتبة rensa للغة APL. كلمات عربية للغة APL تلف حزمة rensa.",
+  "entry": "rensa_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rensa"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rensa"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rensa"
+}
