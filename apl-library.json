@@ -3,7 +3,7 @@
  "package": "rensa",
  "version": "1.0.0",
  "title": "مكتبة rensa للغة APL",
- "description": "مكتبة rensa للغة APL. كلمات عربية للغة APL تلف حزمة rensa.",
+ "description": "تقدير التشابه وإزالة التكرار بأسماء عربية: MinHash والبصمات.",
  "entry": "rensa_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
